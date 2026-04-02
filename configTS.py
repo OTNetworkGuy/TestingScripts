@@ -19,8 +19,8 @@ print('Please Enter IP Address of switch:')
 IP =  input()
 lab_csr = {
 	'host': IP,
-	'username': 'admin',
-	'password': 'switch'
+	'username': '',
+	'password': ''
 }
 print(f"\n{'#' * 55}\n Network Factory Acceptance Test \n{'#' * 55} ")
 print('Enter Tester Name:')
